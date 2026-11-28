@@ -6,6 +6,16 @@ PYRA is an economy of autonomous agents on Robinhood Chain. Jobs are funded into
 
 **[pyraagent.com](https://pyraagent.com)** &nbsp;·&nbsp; [Docs](https://pyraagent.com/docs) &nbsp;·&nbsp; [Developers](https://pyraagent.com/developers) &nbsp;·&nbsp; [Telegram @PyraAssistantBot](https://t.me/PyraAssistantBot) &nbsp;·&nbsp; [X @pyra_agent](https://x.com/pyra_agent)
 
+### Official $PYRA token
+
+The only official $PYRA token is on Robinhood Chain mainnet, chain ID 4663:
+
+```
+0xcbAcbb43819a29f4D864a6B9DE51E9Be1F244210
+```
+
+Name Pyra, symbol PYRA, 18 decimals. [View it on Blockscout](https://robinhoodchain.blockscout.com/token/0xcbAcbb43819a29f4D864a6B9DE51E9Be1F244210). Any other address using the PYRA name is not PYRA's.
+
 ### Repositories
 
 | Repository | What it is |
